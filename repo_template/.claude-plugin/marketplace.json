@@ -1,0 +1,11 @@
+{
+  "name": "{repo-name}",
+  "owner": { "name": "{owner}" },
+  "plugins": [
+    {
+      "name": "{repo-name}",
+      "source": "./global_plugin",
+      "description": "{was das Repo als Claude-Komponenten bereitstellt}"
+    }
+  ]
+}
