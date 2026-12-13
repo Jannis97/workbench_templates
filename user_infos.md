@@ -1,0 +1,1 @@
+in dem repo sollen template dirs und files angelegt werden für die repos in workbench/ das soll derren aufbau und struktur zeigen. 
